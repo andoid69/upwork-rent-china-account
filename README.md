@@ -22,7 +22,7 @@
 ## 📞 联系方式 (Contact Us)
 如果您有任何问题或需要咨询，请通过以下方式联系我们：
 
-* **Telegram**: [@android239](https://t.me/android239)
+* **Telegram**: [@Android_rent_acc](https://t.me/Android_rent_acc)
 * **Telegram 频道**: [加入我们的群组](https://t.me/+hJldva4JoEpkZTVi)
 * **WeChat (微信)**: `wxid_2d88bjeshfno22`
 
